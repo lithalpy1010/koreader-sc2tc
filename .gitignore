@@ -1,0 +1,18 @@
+# 使用者個人修正字典（避免誤提交個人資料）
+sc2tc.koplugin/sc2tc_userfix.txt
+
+# 打包產物與暫存檔
+dist/
+*.zip
+*.tmp
+*.tc.epub
+
+# 作業系統與編輯器檔案
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
